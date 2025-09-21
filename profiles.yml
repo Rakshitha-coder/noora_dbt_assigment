@@ -1,0 +1,15 @@
+noora_dbt_assignment:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: your-gcp-project-id  # Replace with your actual GCP project ID
+      dataset: noora_health_data
+      keyfile: /path/to/your/service-account-key.json  # Replace with path to your service account key
+      location: US
+      priority: interactive
+      threads: 4
+      timeout_seconds: 300
+      retries: 1
+      maximum_bytes_billed: 1000000000

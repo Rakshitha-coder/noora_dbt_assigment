@@ -1,0 +1,21 @@
+id,content,message_type,masked_addressee,masked_from_addr,direction,external_id,external_timestamp,is_deleted,last_status,last_status_timestamp,rendered_content,uuid,inserted_at,updated_at
+1,"Hello! How are you feeling today?",text,user_001,bot_001,outbound,ext_001,2024-01-01 10:00:00,false,sent,2024-01-01 10:00:05,"Hello! How are you feeling today?",msg_uuid_001,2024-01-01 10:00:00,2024-01-01 10:00:05
+2,"I'm feeling better, thank you",text,bot_001,user_001,inbound,ext_002,2024-01-01 10:05:00,false,delivered,2024-01-01 10:05:02,,msg_uuid_002,2024-01-01 10:05:00,2024-01-01 10:05:02
+3,"That's great to hear! Remember to take your medication",text,user_001,bot_001,outbound,ext_003,2024-01-01 10:10:00,false,delivered,2024-01-01 10:10:03,"That's great to hear! Remember to take your medication",msg_uuid_003,2024-01-01 10:10:00,2024-01-01 10:10:03
+4,"I already took it this morning",text,bot_001,user_001,inbound,ext_004,2024-01-01 10:15:00,false,read,2024-01-01 10:15:01,,msg_uuid_004,2024-01-01 10:15:00,2024-01-01 10:15:01
+5,"Perfect! Keep up the good work",text,user_001,bot_001,outbound,ext_005,2024-01-01 10:20:00,false,read,2024-01-01 10:20:02,"Perfect! Keep up the good work",msg_uuid_005,2024-01-01 10:20:00,2024-01-01 10:20:02
+6,"How is your sleep quality?",text,user_002,bot_001,outbound,ext_006,2024-01-01 11:00:00,false,sent,2024-01-01 11:00:05,"How is your sleep quality?",msg_uuid_006,2024-01-01 11:00:00,2024-01-01 11:00:05
+7,"Sleeping better now",text,bot_001,user_002,inbound,ext_007,2024-01-01 11:05:00,false,delivered,2024-01-01 11:05:02,,msg_uuid_007,2024-01-01 11:05:00,2024-01-01 11:05:02
+8,"Excellent! Any side effects from the medication?",text,user_002,bot_001,outbound,ext_008,2024-01-01 11:10:00,false,delivered,2024-01-01 11:10:03,"Excellent! Any side effects from the medication?",msg_uuid_008,2024-01-01 11:10:00,2024-01-01 11:10:03
+9,"No side effects so far",text,bot_001,user_002,inbound,ext_009,2024-01-01 11:15:00,false,read,2024-01-01 11:15:01,,msg_uuid_009,2024-01-01 11:15:00,2024-01-01 11:15:01
+10,"Great! Continue monitoring and let us know if anything changes",text,user_002,bot_001,outbound,ext_010,2024-01-01 11:20:00,false,read,2024-01-01 11:20:02,"Great! Continue monitoring and let us know if anything changes",msg_uuid_010,2024-01-01 11:20:00,2024-01-01 11:20:02
+11,"How are you feeling today?",text,user_003,bot_001,outbound,ext_011,2024-01-02 09:00:00,false,failed,2024-01-02 09:00:05,"How are you feeling today?",msg_uuid_011,2024-01-02 09:00:00,2024-01-02 09:00:05
+12,"I'm doing well, thanks for asking",text,bot_001,user_003,inbound,ext_012,2024-01-02 09:05:00,false,delivered,2024-01-02 09:05:02,,msg_uuid_012,2024-01-02 09:05:00,2024-01-02 09:05:02
+13,"Remember to drink plenty of water",text,user_003,bot_001,outbound,ext_013,2024-01-02 09:10:00,false,delivered,2024-01-02 09:10:03,"Remember to drink plenty of water",msg_uuid_013,2024-01-02 09:10:00,2024-01-02 09:10:03
+14,"Will do, thank you",text,bot_001,user_003,inbound,ext_014,2024-01-02 09:15:00,false,read,2024-01-02 09:15:01,,msg_uuid_014,2024-01-02 09:15:00,2024-01-02 09:15:01
+15,"How is your energy level today?",text,user_001,bot_001,outbound,ext_015,2024-01-02 10:00:00,false,sent,2024-01-02 10:00:05,"How is your energy level today?",msg_uuid_015,2024-01-02 10:00:00,2024-01-02 10:00:05
+16,"Much better than yesterday",text,bot_001,user_001,inbound,ext_016,2024-01-02 10:05:00,false,delivered,2024-01-02 10:05:02,,msg_uuid_016,2024-01-02 10:05:00,2024-01-02 10:05:02
+17,"That's wonderful news!",text,user_001,bot_001,outbound,ext_017,2024-01-02 10:10:00,false,delivered,2024-01-02 10:10:03,"That's wonderful news!",msg_uuid_017,2024-01-02 10:10:00,2024-01-02 10:10:03
+18,"Any questions about your treatment?",text,user_002,bot_001,outbound,ext_018,2024-01-02 11:00:00,false,sent,2024-01-02 11:00:05,"Any questions about your treatment?",msg_uuid_018,2024-01-02 11:00:00,2024-01-02 11:00:05
+19,"No questions right now",text,bot_001,user_002,inbound,ext_019,2024-01-02 11:05:00,false,delivered,2024-01-02 11:05:02,,msg_uuid_019,2024-01-02 11:05:00,2024-01-02 11:05:02
+20,"Keep up the excellent work!",text,user_002,bot_001,outbound,ext_020,2024-01-02 11:10:00,false,read,2024-01-02 11:10:02,"Keep up the excellent work!",msg_uuid_020,2024-01-02 11:10:00,2024-01-02 11:10:02

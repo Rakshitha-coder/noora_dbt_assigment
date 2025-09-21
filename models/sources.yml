@@ -1,0 +1,96 @@
+version: 2
+
+sources:
+  - name: raw_data
+    description: "Raw WhatsApp message data from BigQuery"
+    tables:
+      - name: raw_messages
+        description: "Raw messages data from WhatsApp intervention"
+        columns:
+          - name: id
+            description: "Unique identifier for each message (not primary key)"
+            tests:
+              - not_null
+          - name: content
+            description: "The actual text content of the message (only inbound messages)"
+          - name: message_type
+            description: "The type of message (interactive, text, button etc.)"
+            tests:
+              - not_null
+          - name: masked_addressee
+            description: "Unique ID of the addressee"
+            tests:
+              - not_null
+          - name: masked_from_addr
+            description: "Unique ID of the address from which this message came"
+            tests:
+              - not_null
+          - name: direction
+            description: "Indicates whether the message was incoming or outgoing"
+            tests:
+              - not_null
+              - accepted_values:
+                  values: ['inbound', 'outbound']
+          - name: external_id
+            description: "An identifier used for external systems or integrations"
+          - name: external_timestamp
+            description: "Timestamp of when the message was handled by WhatsApp"
+          - name: is_deleted
+            description: "If the message was deleted by the user"
+          - name: last_status
+            description: "The last known status of the message"
+          - name: last_status_timestamp
+            description: "Timestamp of the last status update"
+          - name: rendered_content
+            description: "The formatted or rendered version of the message content (only outbound messages)"
+          - name: uuid
+            description: "Universal unique identifier for the message"
+            tests:
+              - unique
+              - not_null
+          - name: inserted_at
+            description: "Timestamp when the message was initially recorded in the database"
+            tests:
+              - not_null
+          - name: updated_at
+            description: "Timestamp when the message was last updated in the database"
+            tests:
+              - not_null
+      
+      - name: raw_statuses
+        description: "Raw message status data from WhatsApp intervention"
+        columns:
+          - name: id
+            description: "A unique identifier for each status entry"
+            tests:
+              - unique
+              - not_null
+          - name: status
+            description: "The status of the message (sent, delivered, read, failed, deleted)"
+            tests:
+              - not_null
+              - accepted_values:
+                  values: ['sent', 'delivered', 'read', 'failed', 'deleted']
+          - name: timestamp
+            description: "The datetime stamp when the status was recorded"
+            tests:
+              - not_null
+          - name: uuid
+            description: "A unique identifier for the status record"
+            tests:
+              - unique
+              - not_null
+          - name: message_uuid
+            description: "A unique identifier linking the status to a specific message"
+            tests:
+              - not_null
+          - name: number_id
+            description: "An identifier which may relate to a specific phone number or user account"
+          - name: inserted_at
+            description: "The datetime stamp when the status record was first inserted"
+            tests:
+              - not_null
+          - name: updated_at
+            description: "The datetime stamp when the status record was last updated"
+            tests:
+              - not_null
